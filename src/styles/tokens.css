@@ -1,0 +1,69 @@
+/* =========================================================
+   RepLog Athletic Design Tokens (Strava-inspired palette)
+   ========================================================= */
+:root {
+  --accent: #FC5200;
+  --on-accent: #FFFFFF;
+
+  --radius-xs: 8px;
+  --radius-sm: 10px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 22px;
+  --space-6: 30px;
+
+  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Roboto, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, sans-serif;
+
+  --tabbar-h: 62px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --tap: 44px;
+}
+
+:root, [data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0E0E11;
+  --surface: #17171C;
+  --surface-2: #222229;
+  --surface-3: #2D2D36;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text: #F7F7F8;
+  --text-2: #A6A6B2;
+  --text-3: #72727E;
+  --danger: #EF4444;
+  --success: #22C55E;
+  --success-soft: rgba(34, 197, 94, 0.14);
+  --warn: #F59E0B;
+  --accent-ink: color-mix(in oklab, var(--accent) 88%, white);
+  --accent-soft: color-mix(in oklab, var(--accent) 16%, var(--surface));
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --overlay: rgba(0, 0, 0, 0.65);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #F5F5F3;
+  --surface: #FFFFFF;
+  --surface-2: #EFEFED;
+  --surface-3: #E3E3DF;
+  --border: rgba(20, 20, 24, 0.09);
+  --border-strong: rgba(20, 20, 24, 0.18);
+  --text: #141417;
+  --text-2: #575761;
+  --text-3: #858591;
+  --danger: #DC2626;
+  --success: #16A34A;
+  --success-soft: rgba(22, 163, 74, 0.12);
+  --warn: #D97706;
+  --accent-ink: color-mix(in oklab, var(--accent) 78%, black);
+  --accent-soft: color-mix(in oklab, var(--accent) 13%, white);
+  --shadow: 0 10px 28px rgba(20, 20, 24, 0.1);
+  --overlay: rgba(20, 20, 24, 0.42);
+}

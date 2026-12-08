@@ -1,7 +1,7 @@
 {
   "name": "replog",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,6 +9,8 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^6.0.5"
+    "@sveltejs/vite-plugin-svelte": "^5.1.1",
+    "svelte": "^5.60.2",
+    "vite": "^6.4.6"
   }
 }
